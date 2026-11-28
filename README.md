@@ -2,8 +2,8 @@
 
 **Desarrollador Frontend Senior**
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![GitHub Personal](https://shields.io)](https://github.com)
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/marcos-jos%C3%A9-rivera-souto-11462076/)
+[![GitHub Personal](https://shields.io)](https://github.com/marcosjrs)
 
 ---
 
